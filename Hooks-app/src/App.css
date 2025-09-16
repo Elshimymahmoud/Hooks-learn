@@ -1,0 +1,136 @@
+/* Reset + general */
+* {
+  margin: auto;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f0f2f5;
+  color: #333;
+}
+
+/* Container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Card style */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Titles */
+.title {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #2c3e50;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 12px;
+  color: #34495e;
+}
+
+/* Button */
+.btn {
+  padding: 10px 20px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+/* Counter number */
+.count {
+  display: block;
+  margin-top: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.count.green {
+  color: #27ae60;
+}
+
+.count.red {
+  color: #e74c3c;
+}
+
+/* Input */
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  font-size: 16px;
+  margin-bottom: 12px;
+  transition: border-color 0.3s;
+}
+
+.input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+/* Result text */
+.result {
+  font-size: 16px;
+  color: #555;
+}
+
+.result span {
+  font-weight: bold;
+  color: #3498db;
+}
+/* الوضع الفاتح */
+.light {
+  background-color: #ffffff;
+  color: #222;
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* الوضع الداكن */
+.dark {
+  background-color: #121212;
+  color: #f5f5f5;
+  min-height: 100vh;
+  padding: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* شكل أجمل للـ input */
+label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
